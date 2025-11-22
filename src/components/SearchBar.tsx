@@ -12,6 +12,10 @@ const MODELS = [
     { id: "gpt-5.1", name: "GPT 5.1" },
     { id: "gpt-5", name: "GPT 5" },
     { id: "gpt-5-pro", name: "GPT 5 Pro" },
+    { id: "gpt-5-nano", name: "GPT 5 Nano" },
+    { id: "gpt-5-mini", name: "GPT 5 Mini" },
+    { id: "gpt-5-codex", name: "GPT 5 Codex" },
+    { id: "gpt-5.1-chat-latest", name: "GPT 5.1 Chat Latest" },
 ];
 
 export function SearchBar({ onSearch }: SearchBarProps) {
